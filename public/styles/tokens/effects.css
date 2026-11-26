@@ -1,0 +1,37 @@
+/* =====================================================================
+   J42 MARSEILLE - EFFETS : rayons, ombres, dégradés signature
+   ===================================================================== */
+
+:root {
+  /* ---- Rayons ---- */
+  --r-sm:   6px;
+  --r-md:   12px;
+  --r-lg:   14px;
+  --r-xl:   18px;
+  --r-pill: 999px;
+  --r-favicon: 22px; /* coin du carré favicon, viewBox 96 */
+
+  /* ---- Ombres (teintées nuit, jamais noires) ---- */
+  --shadow-hair: 0 1px 0 rgba(11,31,48,.04);
+  --shadow-card: 0 8px 22px rgba(10,36,64,.10);
+  --shadow-lift: 0 18px 44px rgba(10,36,64,.16);
+  --shadow-focus: 0 0 0 3px rgba(95,106,226,.45);
+
+  /* ---- Dégradé signature « le grand bain » (ciel → mer → horizon) ---- */
+  --grand-bain: linear-gradient(180deg,
+    #0A2440 0%, #163C72 28%, #2E6E9C 52%, #6FB9C4 74%, #BCFDE9 88%, #EAFFC2 100%); /* @kind other */
+
+  /* Variante horizontale pour bannières / en-têtes */
+  --grand-bain-h: linear-gradient(100deg,
+    #0A2440 0%, #1B3F76 34%, #2E6E9C 60%, #6FB9C4 82%, #BCFDE9 100%); /* @kind other */
+
+  /* Voile nuit pour poser du texte sur le dégradé / images */
+  --voile-nuit: linear-gradient(180deg, rgba(10,36,64,.0) 0%, rgba(10,36,64,.72) 100%); /* @kind other */
+
+  /* ---- Transitions ---- */
+  --ease-out: cubic-bezier(.22,.61,.36,1); /* @kind other */
+  --ease-in-out: cubic-bezier(.65,0,.35,1); /* @kind other */
+  --dur-fast: 120ms; /* @kind other */
+  --dur-base: 220ms; /* @kind other */
+  --dur-slow: 420ms; /* @kind other */
+}

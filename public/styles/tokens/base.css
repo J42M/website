@@ -1,0 +1,67 @@
+/* =====================================================================
+   J42 MARSEILLE - BASE
+   Reset léger + défauts de document + patterns récurrents composables.
+   ===================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-body);
+  background: var(--surface-page);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: var(--fw-bold);
+  color: var(--text-strong);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--ls-tight);
+  text-wrap: balance;
+}
+
+p { text-wrap: pretty; }
+
+a { color: var(--text-brand); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+::selection { background: var(--chiffon); color: var(--nuit); }
+
+:focus-visible { outline: none; box-shadow: var(--shadow-focus); border-radius: var(--r-sm); }
+
+/* ---- Pattern « section label » (mono, espacé, majuscules) ---- */
+.j42-label {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-medium);
+  font-size: var(--fs-micro);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--text-brand);
+}
+
+/* ---- « MARSEILLE » sous le wordmark ---- */
+.j42-marseille {
+  font-family: var(--font-mono);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-word);
+  text-transform: uppercase;
+  color: currentColor;
+}
+
+/* ---- Surligneur mot-clé (lime / chiffon) ---- */
+.j42-mark {
+  background: linear-gradient(180deg, transparent 58%, var(--chiffon) 58%);
+  padding: 0 .08em;
+}
+
+/* ---- Fonds signature, prêts à l'emploi ---- */
+.j42-bg-grand-bain { background: var(--grand-bain); }
+.j42-bg-nuit  { background: var(--nuit);  color: var(--text-on-dark); }
+.j42-bg-bleu  { background: var(--bleu);  color: var(--text-on-dark); }

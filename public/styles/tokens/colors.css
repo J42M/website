@@ -1,0 +1,77 @@
+/* =====================================================================
+   J42 MARSEILLE - COULEURS
+   Source de vérité : tokens.css du paquet identity (Bleu J42 #3240DA).
+   Ratio d'usage 60 / 30 / 10 - dominante / typo / accents.
+   ===================================================================== */
+
+:root {
+  /* ---- Couleurs de marque ---- */
+  --bleu:    #3240DA; /* PRINCIPALE - logo, liens, CTA */
+  --nuit:    #0A2440; /* texte principal, fonds sombres */
+  --corail:  #DA823F; /* accent chaud - 1 par slide max (jamais texte blanc dessus) */
+  --aero:    #BCFDE9; /* écume, reflets frais - validations / jalons */
+  --chiffon: #EAFFC2; /* horizon, highlight, mots-clés énergie */
+
+  /* ---- Échelle Bleu J42 ---- */
+  --bleu-50:#EFF0FC; --bleu-100:#DEE0F9; --bleu-200:#B9BEF2; --bleu-300:#8E96EB;
+  --bleu-400:#5F6AE2; --bleu-500:#3240DA; --bleu-600:#2738AF; --bleu-700:#1E328D;
+  --bleu-800:#162C6E; --bleu-900:#102856;
+
+  /* ---- Échelle Corail ---- */
+  --corail-50:#FCF5F0; --corail-100:#F9EBE0; --corail-200:#F2D5BE; --corail-300:#EBBA95;
+  --corail-400:#E29E69; --corail-500:#DA823F; --corail-600:#AA642F; --corail-700:#874D22;
+  --corail-800:#673917; --corail-900:#4D290F;
+
+  /* ---- Échelle Aero ---- */
+  --aero-50:#FAFFFD; --aero-100:#F4FFFB; --aero-200:#E8FEF8; --aero-300:#DAFEF3;
+  --aero-400:#CBFDEE; --aero-500:#BCFDE9; --aero-600:#8AC0BA; --aero-700:#639195;
+  --aero-800:#3F6573; --aero-900:#234258;
+
+  /* ---- Échelle Chiffon ---- */
+  --chiffon-50:#FDFFFA; --chiffon-100:#FCFFF5; --chiffon-200:#F8FFEA; --chiffon-300:#F3FFDD;
+  --chiffon-400:#EFFFCF; --chiffon-500:#EAFFC2; --chiffon-600:#ABC29E; --chiffon-700:#7A9281;
+  --chiffon-800:#4D6667; --chiffon-900:#294352;
+
+  /* ---- Neutres (légèrement froids - famille « mer ») ---- */
+  --blanc:   #FFFFFF; /* surfaces, cartes, wordmark */
+  --sel:     #F6F7F2; /* fond global clair */
+  --ligne:   #DCE6E6; /* bordures, filets */
+  --spectra: #46627A; /* texte secondaire */
+
+  /* ===================================================================
+     ALIAS SÉMANTIQUES - préférer ceux-ci dans les composants
+     =================================================================== */
+
+  /* Fonds / surfaces */
+  --surface-page:      var(--sel);
+  --surface-card:      var(--blanc);
+  --surface-inverse:   var(--nuit);   /* fonds sombres */
+  --surface-brand:     var(--bleu);   /* hero bleu plein */
+  --surface-sunk:      var(--bleu-50);
+
+  /* Texte */
+  --text-strong:   var(--nuit);     /* titres, corps sur fond clair */
+  --text-body:     #14304A;         /* corps long, légèrement adouci */
+  --text-muted:    var(--spectra);  /* secondaire, légendes */
+  --text-on-dark:  var(--blanc);    /* sur nuit / bleu */
+  --text-on-dark-soft: var(--aero); /* secondaire sur fond sombre */
+  --text-brand:    var(--bleu);     /* liens, labels */
+
+  /* Accents */
+  --accent-warm:   var(--corail);   /* énergie - ponctuel */
+  --accent-fresh:  var(--aero);     /* validation / jalon */
+  --accent-high:   var(--chiffon);  /* surlignage mot-clé */
+
+  /* Lignes & état */
+  --border-hair:   var(--ligne);
+  --border-strong: var(--nuit);
+  --focus-ring:    var(--bleu-400);
+
+  /* Sémantique d'état (dérivée de la palette) */
+  --ok:      #1F8A5B; /* validé */
+  --ok-bg:   var(--aero-200);
+  --warn:    var(--corail-600);
+  --warn-bg: var(--corail-100);
+  --info:    var(--bleu-600);
+  --info-bg: var(--bleu-50);
+}

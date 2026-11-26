@@ -1,0 +1,9 @@
+node_modules/
+.local/
+.env
+.env.*
+!.env.example
+public/site.js
+maquette-site/
+formulaire-candidature-airtable/
+LISEZ-MOI.md

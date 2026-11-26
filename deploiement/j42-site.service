@@ -1,0 +1,22 @@
+[Unit]
+Description=Site J42 Marseille
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/srv/j42-site
+EnvironmentFile=/etc/j42-site.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node /srv/j42-site/serveur.cjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

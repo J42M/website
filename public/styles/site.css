@@ -1,0 +1,26 @@
+@import url('./tokens/fonts.css');
+@import url('./tokens/colors.css');
+@import url('./tokens/typography.css');
+@import url('./tokens/spacing.css');
+@import url('./tokens/effects.css');
+@import url('./tokens/base.css');
+
+body{margin:0;background:var(--sel)}button,input,select,textarea{font:inherit;color:inherit}summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}a{color:var(--bleu)}a:hover{color:var(--bleu-700)}
+
+.chiffres-cles {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      border-top: 1.5px solid var(--nuit);
+      border-bottom: 1px solid var(--ligne);
+    }
+    @media (min-width: 42rem) {
+      .chiffres-cles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+.champ-souligne:focus { border-bottom-color:var(--bleu) !important; }
+.expertise-lien:hover { background:var(--blanc) !important; padding-left:16px !important; }
+.bouton-bleu:hover { background:var(--bleu-700) !important; }
+.bouton-nuit:hover { background:var(--bleu-900) !important; }
+.lien-souligne:hover { color:var(--bleu) !important; border-bottom-color:var(--bleu) !important; }
+.lien-navigation:hover { color:var(--bleu) !important; }
+.lien-pied:hover { color:var(--chiffon) !important; }

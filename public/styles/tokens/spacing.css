@@ -1,0 +1,29 @@
+/* =====================================================================
+   J42 MARSEILLE - ESPACEMENT & GRILLE
+   Échelle base 4px. Grille 12 colonnes, marge latérale = 1 colonne vide.
+   ===================================================================== */
+
+:root {
+  /* ---- Espacement (échelle 4px) ---- */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-18: 72px;
+  --space-24: 96px;
+
+  /* ---- Grille ---- */
+  --grid-cols: 12; /* @kind other */
+  --grid-gap:  24px;
+  --grid-margin: 8.3333%;  /* 1 colonne sur 12 - marge latérale de slide */
+
+  /* ---- Conteneurs ---- */
+  --container-doc:   880px;  /* @kind other */
+  --container-wide:  1200px; /* @kind other */
+  --slide-w: 1280px;
+  --slide-h: 720px;
+}

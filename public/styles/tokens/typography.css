@@ -1,0 +1,45 @@
+/* =====================================================================
+   J42 MARSEILLE - TYPOGRAPHIE
+   Space Grotesk (titres) · Inter (corps) · JetBrains Mono (labels/tech)
+   Échelle modulaire - max 3 tailles visibles par slide.
+   ===================================================================== */
+
+:root {
+  /* ---- Familles ---- */
+  --font-display: 'Space Grotesk', system-ui, sans-serif;  /* wordmark + titres (700) */
+  --font-body:    'Inter', system-ui, sans-serif;          /* corps + sous-titres (400/500) */
+  --font-mono:    'JetBrains Mono', 'Space Mono', monospace;/* labels, chiffres, légendes */
+
+  /* ---- Graisses ---- */
+  --fw-regular: 400; /* @kind other */
+  --fw-medium:  500; /* @kind other */
+  --fw-semi:    600; /* @kind other */
+  --fw-bold:    700; /* @kind other */
+
+  /* ---- Échelle (rem, base 16px) ---- */
+  --fs-mega:    5rem;     /* 80px - gros chiffre clé */
+  --fs-display: 3.5rem;   /* 56px - hero / couverture */
+  --fs-h1:      2rem;     /* 32px */
+  --fs-h2:      1.5rem;   /* 24px */
+  --fs-h3:      1.1875rem;/* 19px */
+  --fs-body:    1.0625rem;/* 17px */
+  --fs-small:   0.875rem; /* 14px */
+  --fs-micro:   0.75rem;  /* 12px - labels mono */
+
+  /* ---- Interlignes ---- */
+  --lh-tight:   1.04;  /* @kind other */
+  --lh-snug:    1.18;  /* @kind other */
+  --lh-body:    1.5;   /* @kind other */
+
+  /* ---- Letter-spacing ---- */
+  --ls-display: -0.02em; /* @kind other */
+  --ls-tight:   -0.01em; /* @kind other */
+  --ls-label:   0.18em;  /* @kind other */
+  --ls-word:    0.32em;  /* @kind other */
+
+  /* ---- Rôles composés ---- */
+  --type-title:   var(--fw-bold) var(--fs-h1)/var(--lh-snug) var(--font-display); /* @kind font */
+  --type-display: var(--fw-bold) var(--fs-display)/var(--lh-tight) var(--font-display); /* @kind font */
+  --type-body:    var(--fw-regular) var(--fs-body)/var(--lh-body) var(--font-body); /* @kind font */
+  --type-label:   var(--fw-medium) var(--fs-micro)/1.2 var(--font-mono); /* @kind font */
+}

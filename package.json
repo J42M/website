@@ -1,0 +1,21 @@
+{
+  "name": "j42-marseille",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "build": "esbuild src/site.jsx --bundle --minify --legal-comments=eof --outfile=public/site.js",
+    "prestart": "npm run build",
+    "start": "node serveur.cjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
